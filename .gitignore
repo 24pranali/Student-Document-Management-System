@@ -2,17 +2,7 @@
 backend_spring/target/
 backend_spring/.idea/
 backend_spring/.vs/
-backend_spring/*.iml
-backend_spring/*.log
-backend_spring/.mvn/wrapper/maven-wrapper.jar
 
 # ===== Frontend (React) =====
 frontend/node_modules/
 frontend/.vscode/
-frontend/build/
-frontend/dist/
-frontend/.idea/
-
-# ===== General =====
-.DS_Store
-Thumbs.db
