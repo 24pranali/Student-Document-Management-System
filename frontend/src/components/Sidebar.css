@@ -1,0 +1,101 @@
+/* Sidebar container */
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    position: fixed;
+    left: 0;
+    top: 0;
+    z-index: 1000;
+    transition: width 0.3s ease-in-out;
+    padding-top: 15px;
+}
+
+/* Sidebar header (Logo) */
+.sidebar-header {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px;
+    border-bottom: 1px solid #445c75;
+}
+
+.sidebar-header img {
+    width: 70px;
+    height: 70px;
+}
+
+/* Sidebar Menu */
+.menu {
+    list-style: none;
+    padding: 0;
+    margin-top: 10px;
+    width: 100%;
+    color: #333;
+}
+
+.menu li {
+    display: flex;
+    align-items: center;
+    padding: 12px 20px;
+    gap: 12px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s ease-in-out;
+    color: white;
+    
+}
+
+.menu li:hover {
+    background-color: #f0f0f0;
+    border-left: 4px solid #007bff;
+}
+
+/* Sidebar Buttons */
+.menu li button {
+    background: none;
+    border: none;
+    color: white;
+    font-size: 16px;
+    text-align: left;
+    width: 100%;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+}
+
+.menu li button:hover {
+    background-color: #1E2D3D;
+    color: #17a2b8;
+}
+
+/* Icons */
+.menu li i {
+    font-size: 18px;
+}
+
+/* Active Sidebar Item */
+.menu li.active {
+    background-color: #17a2b8;
+    font-weight: bold;
+}
+
+/* Responsive Design */
+@media screen and (max-width: 768px) {
+    .sidebar {
+        width: 70px;
+    }
+
+    .menu li {
+        justify-content: center;
+        padding: 12px 10px;
+    }
+
+    .menu li a span {
+        display: none;
+    }
+}
